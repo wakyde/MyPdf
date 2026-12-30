@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="把扫描版 PDF 书籍做成可点、可查、可离线阅读的交互网页。已整理《找对英语学习方法的第一本书》第四章全章。">
+<link rel="icon" href="data:,">
+<title>书架｜PDF 交互导读</title>
+<style>
+:root{--paper:#f5f2ea;--card:#fbfaf7;--ink:#1c272d;--muted:#5c6a72;--teal:#1d6d68;--accent:#c55336;--line:#ddd6c8;--shadow:0 10px 30px rgba(28,39,45,.06)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"PingFang SC","Microsoft YaHei","Noto Sans SC",system-ui,sans-serif;line-height:1.75}
+.wrap{max-width:1020px;margin:0 auto;padding:56px 24px 64px}
+.top{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.brand{font-size:13px;letter-spacing:.18em;color:var(--teal);font-weight:700;text-transform:uppercase}
+.tag{font-size:12px;border:1px solid var(--line);border-radius:999px;padding:3px 12px;color:var(--muted);background:var(--card)}
+.hero{display:grid;grid-template-columns:1.4fr 1fr;gap:32px;align-items:center;margin:34px 0 46px;padding-bottom:36px;border-bottom:1px solid var(--line)}
+h1{font-size:clamp(30px,4.4vw,48px);line-height:1.25;margin:0 0 16px;letter-spacing:-.01em}
+h1 em{font-style:normal;color:var(--teal)}
+.lead{margin:0;color:var(--muted);font-size:16px;max-width:34em}
+.hero-art{background:var(--card);border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow);padding:22px}
+.hero-art svg{display:block;width:100%;height:auto}
+.book-head{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap;margin-bottom:18px}
+.book-head h2{margin:0;font-size:23px}
+.book-meta{font-size:14px;color:var(--muted);margin:4px 0 0}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.card{display:flex;flex-direction:column;text-decoration:none;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px;box-shadow:var(--shadow);transition:transform .18s ease,border-color .18s ease}
+.card:hover{transform:translateY(-3px);border-color:var(--teal)}
+.num{font-size:13px;font-weight:700;color:var(--accent);letter-spacing:.1em}
+.card h3{margin:8px 0 8px;font-size:21px}
+.card p{margin:0 0 16px;color:var(--muted);font-size:14.5px;flex:1}
+.foot{display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:13px;color:var(--teal);font-weight:700}
+.pages{font-size:12px;font-weight:400;color:var(--muted)}
+footer{margin-top:40px;padding-top:20px;border-top:1px solid var(--line);color:var(--muted);font-size:13px}
+a:focus-visible{outline:3px solid var(--teal);outline-offset:4px;border-radius:14px}
+@media (max-width:760px){.wrap{padding:32px 16px 44px}.hero{grid-template-columns:1fr;margin:24px 0 32px;padding-bottom:26px}.grid{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){.card{transition:none}.card:hover{transform:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <span class="brand">PDF Interactive Library</span>
+    <span class="tag">单文件网页 · 出处可查 · 无需登录</span>
+  </div>
+
+  <section class="hero">
+    <div>
+      <h1>把难读的书，<br><em>变成能点的导读。</em></h1>
+      <p class="lead">把扫描版 PDF 里的关键段落整理成带交互练习的网页。每个数字和规则旁的圆形角标都能点开，直接对照原书页码、PDF 页码与原文原句。</p>
+    </div>
+    <div class="hero-art" aria-hidden="true">
+      <svg viewBox="0 0 360 220" role="img" aria-label="翻开的书页与书签示意">
+        <rect x="28" y="30" width="140" height="160" rx="8" fill="#1d6d68" opacity=".12"/>
+        <rect x="192" y="30" width="140" height="160" rx="8" fill="#c55336" opacity=".12"/>
+        <path d="M36 24 C88 12 136 18 180 38 L180 198 C136 178 88 172 36 184 Z" fill="#fff" stroke="#1d6d68" stroke-width="2.5"/>
+        <path d="M324 24 C272 12 224 18 180 38 L180 198 C224 178 272 172 324 184 Z" fill="#fff" stroke="#1d6d68" stroke-width="2.5"/>
+        <line x1="56" y1="58" x2="156" y2="56" stroke="#1d6d68" stroke-width="4" stroke-linecap="round"/>
+        <line x1="56" y1="82" x2="148" y2="84" stroke="#b8c8c6" stroke-width="3" stroke-linecap="round"/>
+        <line x1="56" y1="102" x2="136" y2="104" stroke="#b8c8c6" stroke-width="3" stroke-linecap="round"/>
+        <line x1="204" y1="64" x2="298" y2="60" stroke="#b8c8c6" stroke-width="3" stroke-linecap="round"/>
+        <line x1="204" y1="86" x2="286" y2="84" stroke="#b8c8c6" stroke-width="3" stroke-linecap="round"/>
+        <circle cx="268" cy="118" r="14" fill="#c55336"/>
+        <text x="268" y="123" text-anchor="middle" font-size="12" fill="#fff" font-family="sans-serif" font-weight="700">12</text>
+        <path d="M282 132 C294 146 300 156 304 168" fill="none" stroke="#c55336" stroke-width="1.6" stroke-dasharray="3 3"/>
+      </svg>
+    </div>
+  </section>
+
+  <div class="book-head">
+    <div>
+      <h2>《找对英语学习方法的第一本书》</h2>
+      <p class="book-meta">第四章 · 理通法自明（含起点自测与后记）｜建议从第 01 张卡片顺序读起</p>
+    </div>
+    <span class="tag">覆盖原书第 217–283 页</span>
+  </div>
+
+  <div class="grid">
+    <a class="card" href="books/找对英语学习方法的第一本书/index.html">
+      <span class="num">01 · 起点自测 + 入门期</span>
+      <h3>先听见，再看见</h3>
+      <p>先做学习类型与级别自测，再进入入门期：名词声音、图片联想、TPR 全身反应与听说输入原则。</p>
+      <div class="foot"><span>开始阅读 →</span><span class="pages">原书 p.217–236</span></div>
+    </a>
+    <a class="card" href="books/找对英语学习方法的第一本书/upping-the-ante.html">
+      <span class="num">02 · 提高期</span>
+      <h3>让句子沿动作发生</h3>
+      <p>从单词走向句子：可理解输入加一格、句型与情境绑定、听力优先的练习与常见误区拆解。</p>
+      <div class="foot"><span>开始阅读 →</span><span class="pages">原书 p.237–259</span></div>
+    </a>
+    <a class="card" href="books/找对英语学习方法的第一本书/getting-serious.html">
+      <span class="num">03 · 增长期</span>
+      <h3>把输入再推高一格</h3>
+      <p>进入大量输入与主动提升：阅读量级、精泛搭配、复述与输出时机，以及什么时候该“出口”。</p>
+      <div class="foot"><span>开始阅读 →</span><span class="pages">原书 p.260–275</span></div>
+    </a>
+    <a class="card" href="books/找对英语学习方法的第一本书/scaling-everest.html">
+      <span class="num">04 · 高级期 + 后记</span>
+      <h3>把英语过成日常</h3>
+      <p>冲向母语级上限：精炼与准确、近母语化难点、长期习惯维持，附作者后记与全书收束。</p>
+      <div class="foot"><span>开始阅读 →</span><span class="pages">原书 p.276–283</span></div>
+    </a>
+  </div>
+
+  <footer>
+    提示：关键数字和规则，请点开页面里的圆形角标对一下原句。卡片文案为导读整理，原书观点详见各页出处。
+  </footer>
+</div>
+</body>
+</html>
