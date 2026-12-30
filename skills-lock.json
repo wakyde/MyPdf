@@ -1,0 +1,12 @@
+{
+  "skills": {
+    "pdf-to-interactive-web": {
+      "commit": "f6e651e6f1e9f49836117f0067382aed4f67ea86",
+      "computedHash": "4b725327c8fd70e8254f600d8af921c97651a45b3c4bfe5a2e05df184ea7c8e5",
+      "skillPath": "skills/pdf-to-interactive-web/SKILL.md",
+      "source": "ai-azhou/pdf-to-interactive-web",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
