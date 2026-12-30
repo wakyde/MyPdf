@@ -1,0 +1,82 @@
+{
+  "note": "External listening recommendations from Language Reactor (site-scraped live), NOT from the book. Book principles cited via existing SOURCES ids. LR vocabulary figures are website-estimated tags, not guaranteed CEFR levels.",
+  "checked_date": "2026-12-30",
+  "user_supplied_url": "https://www.languagereactor.com/c/es/yt/t_yt_home_es",
+  "user_url_language_note": "es = Spanish catalog; English learning uses /c/en/yt/t_yt_home_en",
+  "english_home": "https://www.languagereactor.com/c/en/yt/t_yt_home_en",
+  "easy_listening_category": "https://www.languagereactor.com/c/en/yt/t_yt_br_easyListening_learners_en",
+  "picks": [
+    {
+      "title": "Learn Real-Life English: Everyday Chores",
+      "channel": "Pensando Inglés",
+      "category": "慢速流程",
+      "lr_vocab_tag": "≈1,700 词",
+      "duration": "20m 09s",
+      "url": "https://www.languagereactor.com/c/en/yt/yc_UCWfbSI127bCvBSclSq8n6bQ/yt_n3BUs9TbnfM",
+      "channel_url": "https://www.languagereactor.com/c/en/yt/yc_UCWfbSI127bCvBSclSq8n6bQ"
+    },
+    {
+      "title": "What I Eat in a Day | Slow British English",
+      "channel": "English with Evie",
+      "category": "慢速流程（中后期）",
+      "lr_vocab_tag": "≈3,500 词",
+      "duration": "14m 38s",
+      "url": "https://www.languagereactor.com/c/en/yt/yc_UC0y5KsJPqgkH-yeuJBJQOKg/yt_eMvOZAyUNeA",
+      "channel_url": "https://www.languagereactor.com/c/en/yt/yc_UC0y5KsJPqgkH-yeuJBJQOKg"
+    },
+    {
+      "title": "Learning English Podcast for Beginners | A1 English Listening Practice",
+      "channel": "English Easy Practice",
+      "category": "分级故事",
+      "lr_vocab_tag": "≈1,200 词",
+      "duration": "8m 54s",
+      "url": "https://www.languagereactor.com/c/en/yt/yc_UCTvMDjmhpuYU8Wfvf54Fzvw/yt_s2EYIDY8wSM",
+      "channel_url": "https://www.languagereactor.com/c/en/yt/yc_UCTvMDjmhpuYU8Wfvf54Fzvw"
+    },
+    {
+      "title": "Listen and Speak English Story For Simple Present Tense",
+      "channel": "English Easy Practice",
+      "category": "分级故事",
+      "lr_vocab_tag": "≈2,500 词",
+      "duration": "9m 35s",
+      "url": "https://www.languagereactor.com/c/en/yt/yc_UCTvMDjmhpuYU8Wfvf54Fzvw/yt_FqmiLz29f9E",
+      "channel_url": "https://www.languagereactor.com/c/en/yt/yc_UCTvMDjmhpuYU8Wfvf54Fzvw"
+    },
+    {
+      "title": "Talking about Daily Routines",
+      "channel": "Easy English",
+      "category": "情境对话",
+      "lr_vocab_tag": "≈2,500 词",
+      "duration": "4m 48s",
+      "url": "https://www.languagereactor.com/c/en/yt/yc_UCTRHegh7UqWuKRymXoqzbzA/yt_JwGnCIsLOpU",
+      "channel_url": "https://www.languagereactor.com/c/en/yt/yc_UCTRHegh7UqWuKRymXoqzbzA"
+    },
+    {
+      "title": "School Conversation, School Dialogue",
+      "channel": "Easy English",
+      "category": "情境对话",
+      "lr_vocab_tag": "≈2,500 词",
+      "duration": "5m 46s",
+      "url": "https://www.languagereactor.com/c/en/yt/yc_UCTRHegh7UqWuKRymXoqzbzA/yt_7isSwerYaQc",
+      "channel_url": "https://www.languagereactor.com/c/en/yt/yc_UCTRHegh7UqWuKRymXoqzbzA"
+    },
+    {
+      "title": "Caillou - WildBrain channel (pick short single episodes)",
+      "channel": "Caillou - WildBrain",
+      "category": "动画场景",
+      "lr_vocab_tag": "≈1,700 词 (channel tag)",
+      "duration": "user selects ~5 min single episode",
+      "url": "https://www.languagereactor.com/c/en/yt/yc_UC4yQCVlLhTmOqX5kUkAGr0g",
+      "channel_url": "https://www.languagereactor.com/c/en/yt/yc_UCAOtE1V7Ots4DjM8JLlrYgg"
+    },
+    {
+      "title": "Easy & Slow English Conversation Practice for Super Beginners",
+      "channel": "Kendra's Language School",
+      "category": "后期样板",
+      "lr_vocab_tag": "≈1,200 词",
+      "duration": "46m 47s",
+      "url": "https://www.languagereactor.com/c/en/yt/yc_UCTYQzAi6YOcgv2mkzsfzmpA/yt_VF-FYgfPdW4",
+      "channel_url": "https://www.languagereactor.com/c/en/yt/yc_UCTYQzAi6YOcgv2mkzsfzmpA"
+    }
+  ]
+}
